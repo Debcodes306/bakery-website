@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Crumbs Bakery</title>
+
+  <!-- Link to CSS (we'll create it next) -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/cart.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+   <div class="page-wrapper">
+  <header>
+    <h1>Sweet Crumbs Bakery</h1>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main>
+    <section>
+      <h2>Freshly Baked Every Day</h2>
+      <p>
+        We bake cakes, bread, and pastries with love and the finest ingredients.
+      </p>
+
+      <a href="menu.html">Order Now</a>
+    </section>
+  </main>
+    </div>
+  <!-- CART SIDEBAR -->
+<div class="cart-sidebar" id="cartSidebar">
+
+  <div class="cart-header">
+    <h2>Your Cart</h2>
+    <span class="close-cart" id="closeCart">✖</span>
+  </div>
+
+  <div class="cart-items" id="cartItems">
+    <p class="empty-cart">Your cart is empty 🍩</p>
+  </div>
+
+  <div class="cart-footer">
+    <h3>Total: ₦<span id="cartTotal">0</span></h3>
+    <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+  </div>
+
+</div>
+
+<!-- CART ICON -->
+<div class="cart-icon" id="cartIcon">
+  🛒 <span class="cart-count" id="cartCount">0</span>
+</div>
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-brand">
+      <h2>Sweet Crumbs Bakery</h2>
+      <p>Freshly baked treats made with love every day 🍰</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact</h3>
+      <p>📍 Lagos, Nigeria</p>
+      <p>📞 +234 800 000 0000</p>
+      <p>✉️ sweetcrumbs@email.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Sweet Crumbs Bakery. All rights reserved.</p>
+  </div>
+</footer>
+
+
+<!-- CART SCRIPT -->
+<script src="assets/js/cart.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Sweet Crumbs Bakery</title>
+
+  <!-- MAIN CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/cart.css">
+
+  <style>
+    body {
+      background: #fff7f9;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .checkout-container {
+      max-width: 900px;
+      margin: 60px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .checkout-container h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #e17055;
+    }
+
+    .checkout-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .checkout-section h2 {
+      margin-bottom: 15px;
+      font-size: 1.2rem;
+      color: #333;
+    }
+
+    .checkout-section input,
+    .checkout-section textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 6px;
+      border: 1px solid #ddd;
+      outline: none;
+    }
+
+    .place-order {
+      width: 100%;
+      padding: 14px;
+      background: #f093a6;
+      border: none;
+      color: #fff;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .place-order:hover {
+      background: #e17055;
+    }
+
+    .order-summary {
+      background: #fff0f4;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .order-summary p {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="checkout-container">
+    <h1>Checkout</h1>
+
+    <div class="checkout-grid">
+
+      <!-- CUSTOMER DETAILS -->
+      <div class="checkout-section">
+        <h2>Customer Information</h2>
+
+        <input type="text" placeholder="Full Name" />
+        <input type="email" placeholder="Email Address" />
+        <input type="tel" placeholder="Phone Number" />
+        <textarea placeholder="Delivery Address"></textarea>
+
+        <button class="place-order">Place Order</button>
+      </div>
+
+      <!-- ORDER SUMMARY -->
+      <div class="checkout-section order-summary">
+        <h2>Order Summary</h2>
+
+        <p><span>Items</span><span id="summaryItems">0</span></p>
+        <p><span>Total</span><span>₦<span id="summaryTotal">0</span></span></p>
+      </div>
+
+    </div>
+  </div>
+<script>
+  const checkoutCart = JSON.parse(localStorage.getItem("checkoutCart")) || [];
+  const checkoutTotal = localStorage.getItem("checkoutTotal") || 0;
+
+  document.getElementById("summaryItems").textContent = checkoutCart.length;
+  document.getElementById("summaryTotal").textContent = checkoutTotal;
+</script>
+
+</body>
+</html>
